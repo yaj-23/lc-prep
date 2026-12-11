@@ -1,14 +1,19 @@
 # Time: O(n) | Space: O(1)
-# Reconstructed from the user's submitted code and the agreed range() correction.
+# Post-break reattempt: 15 minutes.
 class Solution:
     def moveZeroes(self, nums: list[int]) -> None:
-        write = 0
+        """
+        Do not return anything, modify nums in-place instead.
+        """
         zero = 0
+        write =0
         for i in range(len(nums)):
-            if nums[i] != 0:
+            if (nums[i] != 0):
                 nums[write] = nums[i]
                 write+=1
             else:
+                nums[i] = None
                 zero+=1
-        for b in range(write, len(nums)):
-            nums[b] = 0
+
+        for i in range(write, len(nums)):
+            nums[i] = 0
