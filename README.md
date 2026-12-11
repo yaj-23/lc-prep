@@ -36,7 +36,7 @@ Hash operation bounds are average-case. For Group Anagrams, n is the number of w
 | 167 | Two Sum II | [Python](two-pointers/0167_two_sum_ii.py) | O(n) | O(1) | Retained |
 | 26 | Remove Duplicates from Sorted Array | [Python](two-pointers/0026_remove_duplicates.py) | O(n) | O(1) | Original optimal solution; optimization refreshed |
 | 27 | Remove Element | [Python](two-pointers/0027_remove_element.py) | O(n) | O(1) | Completed |
-| 283 | Move Zeroes | [Python](two-pointers/0283_move_zeroes.py) | O(n) | O(1) | Retained; 15-minute reattempt |
+| 283 | Move Zeroes | [Python](two-pointers/0283_move_zeroes.py) | O(n) | O(1) | Retained; 15-minute reattempt, optimized |
 | 11 | Container With Most Water | [Python](two-pointers/0011_container_with_most_water.py) | O(n) | O(1) | Completed |
 | 15 | 3Sum | [Python](two-pointers/0015_three_sum.py) | O(n²) | O(n)* | Completed |
 
@@ -51,7 +51,7 @@ Hash operation bounds are average-case. For Group Anagrams, n is the number of w
 | Valid Palindrome | 15 min | Algorithm retained; Python syntax friction |
 | Two Sum II | 9 min | Independent, optimal |
 | Remove Duplicates | 9 min | Retained; space optimization refreshed |
-| Move Zeroes | 15 min | Retained; redundant zero counter and temporary writes |
+| Move Zeroes | 15 min | Retained; redundant counter and temporary writes removed |
 
 Total: 61 minutes, excluding subsequent review and optimization.
 
