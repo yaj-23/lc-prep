@@ -8,7 +8,7 @@ Python solutions organized by problem-solving pattern. The goal is to build inde
 - 15 solution files backfilled from study sessions.
 - 3 source files pending verification.
 - Arrays and hashing reinforcement: Valid Sudoku and Group Anagrams reattempted.
-- Post-break revision: 5 of 6 problems completed, 46 minutes of initial solving time.
+- Post-break revision: 6 of 6 problems completed, 61 minutes of initial solving time.
 
 ### Arrays & Hashing
 
@@ -36,7 +36,7 @@ Hash operation bounds are average-case. For Group Anagrams, n is the number of w
 | 167 | Two Sum II | [Python](two-pointers/0167_two_sum_ii.py) | O(n) | O(1) | Retained |
 | 26 | Remove Duplicates from Sorted Array | [Python](two-pointers/0026_remove_duplicates.py) | O(n) | O(1) | Original optimal solution; optimization refreshed |
 | 27 | Remove Element | [Python](two-pointers/0027_remove_element.py) | O(n) | O(1) | Completed |
-| 283 | Move Zeroes | [Python](two-pointers/0283_move_zeroes.py) | O(n) | O(1) | Completed; revision pending |
+| 283 | Move Zeroes | [Python](two-pointers/0283_move_zeroes.py) | O(n) | O(1) | Retained; 15-minute reattempt |
 | 11 | Container With Most Water | [Python](two-pointers/0011_container_with_most_water.py) | O(n) | O(1) | Completed |
 | 15 | 3Sum | [Python](two-pointers/0015_three_sum.py) | O(n²) | O(n)* | Completed |
 
@@ -51,9 +51,9 @@ Hash operation bounds are average-case. For Group Anagrams, n is the number of w
 | Valid Palindrome | 15 min | Algorithm retained; Python syntax friction |
 | Two Sum II | 9 min | Independent, optimal |
 | Remove Duplicates | 9 min | Retained; space optimization refreshed |
-| Move Zeroes | — | Next |
+| Move Zeroes | 15 min | Retained; redundant zero counter and temporary writes |
 
-Total: 46 minutes, excluding subsequent review and optimization.
+Total: 61 minutes, excluding subsequent review and optimization.
 
 ## Roadmap
 
@@ -61,7 +61,7 @@ Total: 46 minutes, excluding subsequent review and optimization.
 - [x] Initial two pointers coverage
 - [x] Reattempt Valid Sudoku
 - [x] Reattempt Group Anagrams
-- [ ] Finish post-break revision: Move Zeroes
+- [x] Finish post-break revision: Move Zeroes
 - [ ] Reattempt Longest Consecutive Sequence
 - [ ] 349 — Intersection of Two Arrays
 - [ ] 290 — Word Pattern
@@ -72,4 +72,4 @@ Total: 46 minutes, excluding subsequent review and optimization.
 
 ## Source notes
 
-Backfilled solutions preserve the learner's algorithms and variable names, with debug output removed and some comments condensed. Two Sum incorporates the learner's explicitly identified dictionary-lookup improvement. Move Zeroes and 3Sum incorporate the corrections discussed in the study sessions; the complete final submitted versions were not available verbatim. Valid Anagram, Ransom Note and the corrected Longest Consecutive Sequence are not included until the original source can be verified. No LeetCode submissions or test results were independently retrieved during this backfill.
+Backfilled solutions preserve the learner's algorithms and variable names, with debug output removed and some comments condensed. Two Sum incorporates the learner's explicitly identified dictionary-lookup improvement. Move Zeroes has been updated with the learner's December 11 reattempt, with debug output removed. 3Sum incorporates the corrections discussed in the study sessions; its complete final submitted version was not available verbatim. Valid Anagram, Ransom Note and the corrected Longest Consecutive Sequence are not included until the original source can be verified. No LeetCode submissions or test results were independently retrieved during this backfill.
